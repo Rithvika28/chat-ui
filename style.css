@@ -1,0 +1,131 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#6366f1,#9333ea);
+}
+
+/* Chat Box */
+.chat-wrapper{
+  width:360px;
+  height:550px;
+  background:rgba(255,255,255,0.15);
+  backdrop-filter:blur(15px);
+  border-radius:20px;
+  display:flex;
+  flex-direction:column;
+  box-shadow:0 20px 40px rgba(0,0,0,0.3);
+  overflow:hidden;
+}
+
+/* Header */
+.chat-header{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:15px;
+  background:rgba(255,255,255,0.25);
+  color:white;
+}
+
+.chat-header h3{
+  font-size:18px;
+}
+
+.chat-header span{
+  font-size:12px;
+  opacity:0.8;
+}
+
+.avatar{
+  width:40px;
+  height:40px;
+  background:white;
+  color:#4f46e5;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  border-radius:50%;
+  font-size:20px;
+}
+
+/* Body */
+.chat-body{
+  flex:1;
+  padding:15px;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  overflow-y:auto;
+}
+
+/* Messages */
+.msg{
+  max-width:75%;
+  padding:12px 15px;
+  border-radius:18px;
+  font-size:14px;
+  animation:fadeIn 0.4s ease;
+}
+
+.received{
+  background:rgba(255,255,255,0.8);
+  color:#111;
+  align-self:flex-start;
+}
+
+.sent{
+  background:linear-gradient(135deg,#4f46e5,#6366f1);
+  color:white;
+  align-self:flex-end;
+}
+
+/* Input */
+.chat-input{
+  display:flex;
+  padding:12px;
+  background:rgba(255,255,255,0.25);
+}
+
+.chat-input input{
+  flex:1;
+  padding:12px;
+  border:none;
+  outline:none;
+  border-radius:20px;
+}
+
+.chat-input button{
+  margin-left:10px;
+  width:45px;
+  border:none;
+  border-radius:50%;
+  background:#4f46e5;
+  color:white;
+  font-size:18px;
+  cursor:pointer;
+}
+
+.chat-input button:hover{
+  background:#4338ca;
+}
+
+/* Animation */
+@keyframes fadeIn{
+  from{
+    opacity:0;
+    transform:translateY(10px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
